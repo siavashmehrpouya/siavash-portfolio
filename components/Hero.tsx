@@ -16,8 +16,8 @@ const container: Variants = {
   show: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.12,
-      delayChildren: 0.1,
+      staggerChildren: 0.1,
+      delayChildren: 0.08,
     },
   },
 };
@@ -25,13 +25,13 @@ const container: Variants = {
 const item: Variants = {
   hidden: {
     opacity: 0,
-    y: 24,
+    y: 18,
   },
   show: {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.6,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -75,7 +75,18 @@ export default function Hero() {
         variants={container}
         initial="hidden"
         animate="show"
-        className="mx-auto grid min-h-[92vh] max-w-7xl items-center gap-20 px-6 py-24 lg:grid-cols-[1.15fr_0.85fr]"
+        className="
+          mx-auto grid
+          min-h-[calc(100svh-5.5rem)]
+          max-w-7xl
+          items-center
+          gap-12
+          px-6
+          py-10
+          lg:grid-cols-[1.15fr_0.85fr]
+          lg:gap-14
+          lg:py-8
+        "
       >
         {/* Left Column */}
         <div>
@@ -96,7 +107,17 @@ export default function Hero() {
 
           <motion.h1
             variants={item}
-            className="mt-10 text-6xl font-black leading-[0.9] tracking-tight text-zinc-950 md:text-8xl"
+            className="
+              mt-7
+              text-5xl
+              font-black
+              leading-[0.9]
+              tracking-tight
+              text-zinc-950
+              sm:text-6xl
+              md:text-7xl
+              lg:text-7xl
+            "
           >
             Siavash
             <br />
@@ -105,7 +126,7 @@ export default function Hero() {
 
           <motion.h2
             variants={item}
-            className="mt-7 text-xl font-medium text-zinc-600 md:text-2xl"
+            className="mt-5 text-lg font-medium text-zinc-600 sm:text-xl md:text-2xl"
           >
             Technical Project Manager
 
@@ -116,7 +137,7 @@ export default function Hero() {
 
           <motion.p
             variants={item}
-            className="mt-8 max-w-2xl text-lg leading-8 text-zinc-600"
+            className="mt-6 max-w-2xl text-base leading-7 text-zinc-600 sm:text-lg sm:leading-8"
           >
             PMP-certified Technical Project Manager with 5+ years of
             experience delivering enterprise software, CRM,
@@ -124,9 +145,10 @@ export default function Hero() {
             initiatives.
           </motion.p>
 
+          {/* CTA Buttons */}
           <motion.div
             variants={item}
-            className="mt-12 flex flex-wrap gap-4"
+            className="mt-8 flex flex-wrap gap-3"
           >
             <a
               href="/resume.pdf"
@@ -141,13 +163,14 @@ export default function Hero() {
               href="https://www.linkedin.com/in/siavash-mehrpouya"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900"
+              className="inline-flex items-center rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition-all hover:-translate-y-1 hover:border-zinc-900 hover:shadow-lg"
             >
               LinkedIn
             </a>
-                        <a
+
+            <a
               href="#contact"
-              className="group inline-flex items-center gap-2 rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition-all hover:border-zinc-900 hover:shadow-lg"
+              className="group inline-flex items-center gap-2 rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition-all hover:-translate-y-1 hover:border-zinc-900 hover:shadow-lg"
             >
               <Mail className="h-4 w-4" />
 
@@ -157,9 +180,10 @@ export default function Hero() {
             </a>
           </motion.div>
 
+          {/* Stats */}
           <motion.div
             variants={item}
-            className="mt-20 grid max-w-3xl grid-cols-3 gap-8 border-t border-zinc-200 pt-10"
+            className="mt-10 grid max-w-3xl grid-cols-3 gap-5 border-t border-zinc-200 pt-7 sm:gap-8"
           >
             {stats.map((stat) => (
               <motion.div
@@ -173,20 +197,21 @@ export default function Hero() {
                   damping: 24,
                 }}
               >
-                <h3 className="text-4xl font-bold tracking-tight text-zinc-900">
+                <h3 className="text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl">
                   {stat.value}
                 </h3>
 
-                <p className="mt-2 text-sm text-zinc-500">
+                <p className="mt-1 text-xs text-zinc-500 sm:text-sm">
                   {stat.label}
                 </p>
               </motion.div>
             ))}
           </motion.div>
 
+          {/* Desktop tagline */}
           <motion.div
             variants={item}
-            className="mt-20 flex items-center gap-3 text-sm text-zinc-400"
+            className="mt-8 hidden items-center gap-3 text-sm text-zinc-400 lg:flex"
           >
             <div className="h-px w-12 bg-zinc-300" />
 
@@ -202,7 +227,7 @@ export default function Hero() {
           variants={item}
           className="relative flex justify-center lg:justify-end"
         >
-          <div className="relative w-full max-w-md">
+          <div className="relative w-full max-w-sm lg:max-w-[390px]">
             {/* Background Glow */}
             <motion.div
               animate={{
@@ -220,7 +245,7 @@ export default function Hero() {
             {/* Image Card */}
             <motion.div
               whileHover={{
-                y: -10,
+                y: -8,
                 rotate: -1.5,
                 scale: 1.02,
               }}
@@ -237,26 +262,27 @@ export default function Hero() {
                   alt="Siavash Mehrpouya"
                   fill
                   priority
-                  sizes="(max-width:1024px) 90vw, 420px"
+                  sizes="(max-width:1024px) 85vw, 390px"
                   className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-black/5 via-transparent to-white/5" />
               </div>
-                            <div className="pointer-events-none absolute inset-0 rounded-[2.5rem] ring-1 ring-white/40" />
+
+              <div className="pointer-events-none absolute inset-0 rounded-[2.5rem] ring-1 ring-white/40" />
             </motion.div>
 
             {/* Floating Status */}
             <motion.div
               animate={{
-                y: [0, -8, 0],
+                y: [0, -6, 0],
               }}
               transition={{
                 duration: 4,
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="absolute -bottom-7 left-1/2 flex -translate-x-1/2 items-center gap-3 rounded-full border border-zinc-200 bg-white/90 px-6 py-3 shadow-xl backdrop-blur-xl"
+              className="absolute -bottom-6 left-1/2 flex -translate-x-1/2 items-center gap-3 rounded-full border border-zinc-200 bg-white/90 px-5 py-3 shadow-xl backdrop-blur-xl"
             >
               <span className="relative flex h-3 w-3">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
