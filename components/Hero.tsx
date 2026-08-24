@@ -40,11 +40,11 @@ const item: Variants = {
 const stats = [
   {
     value: "5+",
-    label: "Years Experience",
+    label: "Years in Technology Delivery",
   },
   {
-    value: "20+",
-    label: "Projects Delivered",
+    value: "4–6",
+    label: "Concurrent Initiatives",
   },
   {
     value: "PMP",
@@ -128,21 +128,26 @@ export default function Hero() {
             variants={item}
             className="mt-5 text-lg font-medium text-zinc-600 sm:text-xl md:text-2xl"
           >
-            Technical Project Manager
-
-            <span className="mx-3 text-zinc-300">•</span>
-
-            Software Delivery
+            Technical Project Manager / Development Manager
           </motion.h2>
+
+          <motion.div
+            variants={item}
+            className="mt-3 text-sm font-medium text-indigo-600 sm:text-base"
+          >
+            Software • Digital • Creative Production
+          </motion.div>
 
           <motion.p
             variants={item}
             className="mt-6 max-w-2xl text-base leading-7 text-zinc-600 sm:text-lg sm:leading-8"
           >
             PMP-certified Technical Project Manager with 5+ years of
-            experience delivering enterprise software, CRM,
-            cross-functional delivery, and digital transformation
-            initiatives.
+            experience delivering software, digital products, CRM and
+            systems initiatives across engineering, QA, Product,
+            business, and external partners. My background also
+            includes creative and animation production, bringing
+            together technical delivery and creative collaboration.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -169,7 +174,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="#contact"
+              href="mailto:siavash.mehrpouya@gmail.com"
               className="group inline-flex items-center gap-2 rounded-full border border-zinc-300 bg-white px-6 py-3 text-sm font-semibold text-zinc-900 transition-all hover:-translate-y-1 hover:border-zinc-900 hover:shadow-lg"
             >
               <Mail className="h-4 w-4" />
@@ -216,8 +221,8 @@ export default function Hero() {
             <div className="h-px w-12 bg-zinc-300" />
 
             <span>
-              Building software, leading teams, and shipping products
-              that create real impact.
+              Building software, leading teams, and bringing structure
+              to complex delivery.
             </span>
           </motion.div>
         </div>

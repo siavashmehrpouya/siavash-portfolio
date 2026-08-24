@@ -26,7 +26,6 @@ export default function CaseStudyHero({
       </div>
 
       <div className="mx-auto grid max-w-7xl items-center gap-20 px-6 py-28 lg:grid-cols-[1.1fr_0.9fr]">
-
         {/* Left */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -59,9 +58,14 @@ export default function CaseStudyHero({
 
         {/* Right */}
         <div className="flex justify-center lg:justify-end">
-          <GlassDashboard />
+          <GlassDashboard
+            progress={100}
+            status="COMPLETED"
+            projectStatus="Completed"
+            teams="6–9"
+            release="DELIVERED"
+          />
         </div>
-
       </div>
     </section>
   );
