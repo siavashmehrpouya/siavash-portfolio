@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import {
   ArrowUpRight,
   Mail,
-  Linkedin,
   MapPin,
 } from "lucide-react";
 
@@ -28,11 +27,11 @@ export default function ContactPage() {
               </p>
 
               <h1 className="mt-6 text-5xl font-black tracking-tight text-zinc-950 md:text-7xl">
-                Let's talk.
+                Let&apos;s talk.
               </h1>
 
               <p className="mt-7 max-w-3xl text-xl leading-8 text-zinc-600 md:text-2xl">
-                I'm always open to conversations about technology,
+                I&apos;m always open to conversations about technology,
                 software delivery, creative production, and interesting
                 projects.
               </p>
@@ -149,8 +148,12 @@ export default function ContactPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-all hover:border-white/30 hover:bg-white/10"
               >
-                <Linkedin className="h-4 w-4" />
+                <span className="flex h-4 w-4 items-center justify-center rounded-sm bg-white text-[10px] font-bold text-zinc-950">
+                  in
+                </span>
+
                 LinkedIn
+
                 <ArrowUpRight className="h-4 w-4" />
               </a>
 

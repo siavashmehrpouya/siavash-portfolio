@@ -11,11 +11,11 @@ type Props = {
 };
 
 export default function GlassDashboard({
-  progress = 100,
-  status = "COMPLITED",
-  projectStatus = "Completed",
-  teams = "6-9",
-  release = "DELIVERED",
+  progress = 82,
+  status = "LIVE",
+  projectStatus = "On Track",
+  teams = "—",
+  release = "READY",
 }: Props) {
   return (
     <motion.div
