@@ -16,7 +16,6 @@ const categories: Category[] = [
   "All",
   "Software",
   "Technology",
-  "Engineering",
   "Creative",
 ];
 
@@ -27,44 +26,54 @@ const projects = [
     category: "Software" as Category,
     status: "ready",
     description:
-      "Technical project management across CRM, software, and digital-platform initiatives involving engineering, QA, Product, business, and external partners.",
+      "Coordinated full-lifecycle enterprise CRM delivery involving Microsoft Dynamics 365, custom development, integrations, QA/UAT, and external vendors. Improved key workflow turnaround times by approximately 20–25% and managed a critical release schedule change.",
     technologies: [
       "Microsoft Dynamics 365",
       "Power Apps",
       "Dataverse",
+      "System Integrations",
+      "Dependency Management",
+      "Release Management",
+      "QA / UAT",
       "Jira",
+      "Azure DevOps",
       "Agile",
-      "AI",
     ],
   },
   {
-    title: "Ava Media",
+    title: "Ava Media — Streaming Platform",
     href: "/projects/ava-media",
     category: "Software" as Category,
     status: "ready",
     description:
-      "Managed delivery of a multi-platform digital product across Web, Mobile, and Smart TV, supporting 50K+ users.",
+      "Coordinated delivery of a multi-platform streaming product across Web, Mobile, and Smart TV, serving 50K+ users. Managed cross-team coordination, approximately 15 contributors, and 6–8 API and integration dependencies.",
     technologies: [
       "Web",
       "Mobile",
       "Smart TV",
+      "Live Streaming",
+      "Video on Demand",
+      "API Integrations",
+      "Release Sequencing",
       "Scrum",
+      "Kanban",
       "QA / UAT",
-      "APIs",
     ],
   },
   {
     title: "Korek Telecom",
     href: "/projects/korek-telecom",
     category: "Technology" as Category,
-    status: "construction",
+    status: "ready",
     description:
-      "Technology and telecommunications project experience involving vendors, contractors, infrastructure, and cross-functional delivery.",
+      "Supported 4–6 telecommunications and technology initiatives valued at over $1M, coordinating engineering, operations, contractors, and external vendors across complex infrastructure and technology projects.",
     technologies: [
       "Telecommunications",
-      "Infrastructure",
-      "Vendors",
+      "IT Infrastructure",
       "Project Management",
+      "Vendor Management",
+      "Cross-Team Coordination",
+      "Project Reporting",
     ],
   },
   {
@@ -73,11 +82,13 @@ const projects = [
     category: "Engineering" as Category,
     status: "construction",
     description:
-      "Selected engineering and structural project experience will be presented here.",
+      "Selected structural engineering and infrastructure project experience, reflecting my engineering foundation and structured approach to technical challenges, project coordination, and complex problem-solving.",
     technologies: [
       "Structural Engineering",
       "Civil Engineering",
-      "Project Coordination",
+      "Infrastructure",
+      "Technical Coordination",
+      "Project Management",
     ],
   },
   {
@@ -86,36 +97,42 @@ const projects = [
     category: "Creative" as Category,
     status: "ready",
     description:
-      "Creative and production coordination for a Newroz campaign combining cultural storytelling, media, and music.",
+      "Creative and production coordination for a Newroz campaign combining cultural storytelling, media, and music, bringing together creative contributors and production activities.",
     technologies: [
       "Campaign",
-      "Production",
-      "Creative",
+      "Production Coordination",
+      "Creative Collaboration",
+      "Media",
       "Music",
     ],
   },
   {
-    title: "Animation Production",
+    title: "Television Animation Production",
     href: "/projects/animation-production",
     category: "Creative" as Category,
     status: "ready",
     description:
-      "Ongoing television animation production involving timelines, deliverables, reviews, dependencies, and team coordination.",
+      "Ongoing project management for a planned 20-episode animated television production involving a multidisciplinary team of approximately 7 contributors. Coordinating timelines, creative reviews, dependencies, and delivery milestones.",
     technologies: [
       "Animation",
-      "Production",
-      "Coordination",
-      "Creative",
+      "Project Management",
+      "Creative Production",
+      "Milestone Planning",
+      "Dependency Management",
+      "Team Coordination",
     ],
   },
   {
-    title: "Music Production",
+    title: "Independent Music Production",
     href: "/music",
     category: "Creative" as Category,
     status: "ready",
     description:
-      "Songwriting, recording, production, mixing, mastering, and creative direction for independent music releases.",
+      "Songwriting, guitar performance, singing, recording, and independent music production, both as a solo artist and as part of a musical duo with my wife.",
     technologies: [
+      "Songwriting",
+      "Guitar",
+      "Vocals",
       "Logic Pro",
       "Recording",
       "Mixing",
@@ -124,14 +141,22 @@ const projects = [
   },
 ];
 
+// Temporarily hide Engineering Projects.
+// The project data and its dedicated page remain available
+// for future development.
+
+const visibleProjects = projects.filter(
+  (project) => project.category !== "Engineering"
+);
+
 export default function Projects() {
   const [activeCategory, setActiveCategory] =
     useState<Category>("All");
 
   const filteredProjects =
     activeCategory === "All"
-      ? projects
-      : projects.filter(
+      ? visibleProjects
+      : visibleProjects.filter(
           (project) => project.category === activeCategory
         );
 
@@ -158,9 +183,10 @@ export default function Projects() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-zinc-600">
-            A selection of software, technology, engineering, and
-            creative projects that reflect how I lead teams,
-            coordinate delivery, and bring complex work together.
+            A selection of software, technology, and creative
+            projects that reflect my experience in cross-team
+            coordination, complex delivery, technical
+            problem-solving, and creative collaboration.
           </p>
         </motion.div>
 

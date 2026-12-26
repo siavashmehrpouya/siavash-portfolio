@@ -1,3 +1,4 @@
+
 "use client";
 
 import { motion } from "framer-motion";
@@ -5,67 +6,93 @@ import { ArrowUpRight, BriefcaseBusiness } from "lucide-react";
 
 const experiences = [
   {
-    period: "Mar 2020 — Jun 2026",
+    period: "Mar 2020 — Aug 2026",
     company: "Carbon",
     role: "Technical Project Manager",
     location: "Dubai, UAE → Vancouver, Canada",
     description:
-      "Led software, CRM, digital-platform, and systems initiatives across engineering, QA, Product, business, and external partners.",
+      "Led full-lifecycle software, enterprise CRM, digital-platform, and systems initiatives across engineering, QA, product, business, and external vendor teams.",
     highlights: [
-      "Managed 4–6 concurrent technical product and software initiatives.",
-      "Led cross-functional teams typically involving 6–9 core contributors, with broader stakeholder groups reaching approximately 12.",
-      "Managed software and CRM initiatives with project budgets of approximately $100K–$300K.",
-      "Delivered approximately 4–6 projects over an 18-month period across 5–7 month delivery cycles.",
-      "Worked with Microsoft Dynamics 365, Power Apps, Dataverse, integrations, Jira, Confluence, Excel, and Microsoft Project.",
-      "Improved CRM handoff turnaround by approximately 20–25% by clarifying requirements, ownership, and handoff responsibilities.",
+      "Managed 4–6 concurrent technical product and software initiatives, coordinating priorities, milestones, resources, and cross-project dependencies.",
+      "Led cross-functional teams of 6–10 core contributors and managed wider stakeholder and vendor groups.",
+      "Managed initiatives with budgets ranging from $100K to $300K across 5–9 month delivery cycles.",
+      "Coordinated full-lifecycle software delivery from requirements and planning through development, integration, testing, release, and post-release stabilization.",
+      "Built milestone forecasts, dashboards, and project-health reports to support leadership decisions and identify delivery risks.",
+      "Protected a target release following a critical vendor delay by coordinating recovery activities, resequencing work, and escalating risks.",
+      "Successfully managed a client-driven release date change of two weeks by reassessing dependencies, reprioritizing scope, and aligning stakeholders.",
+      "Coordinated enterprise CRM implementations involving Microsoft Dynamics 365, Power Apps, Dataverse, custom development, integrations, and QA/UAT.",
+      "Improved key CRM workflow turnaround times by approximately 20–25% through clearer requirements, ownership, and handoff responsibilities.",
+      "Established structured intake and ownership processes using Jira and Confluence to improve business-to-engineering coordination.",
+    ],
+    projects: [
+      {
+        title: "Ava Media — Multi-Platform Streaming Product",
+        description:
+          "Coordinated the delivery of a streaming platform across Web, Mobile, and Smart TV, serving more than 50,000 users.",
+        highlights: [
+          "Coordinated approximately 15 contributors across engineering, QA, and external partners.",
+          "Managed 6–8 API and integration dependencies.",
+          "Coordinated release sequencing, QA/UAT, stakeholder alignment, and post-release stabilization.",
+          "Applied Scrum during development and Kanban workflows during live production.",
+        ],
+      },
     ],
     tags: [
-      "Technical PM",
-      "CRM",
+      "Technical Project Management",
+      "Cross-Team Coordination",
       "Software Delivery",
-      "Jira",
+      "Enterprise CRM",
+      "Dependency Management",
+      "Release Management",
       "Agile",
-      "Cross-functional",
+      "Jira",
+      "Azure DevOps",
     ],
   },
   {
-    period: "Earlier Experience",
+    period: "2017 — 2019",
     company: "Korek Telecom",
-    role: "Project Management / Technical Project Coordination",
+    role: "IT Project Coordinator / Assistant Project Manager",
     location: "Iraq",
     description:
-      "Progressed through project coordination and project-management responsibilities across telecommunications and technology initiatives.",
+      "Progressed through project coordination and project-management responsibilities across telecommunications and technology initiatives, working with engineering, operations, contractors, and external vendors.",
     highlights: [
-      "Supported approximately 4–6 telecommunications and technology initiatives.",
-      "Worked on projects with values exceeding $1M.",
-      "Coordinated vendor and contractor teams of up to approximately 15–20 contributors.",
-      "Progressed from Project Coordinator to Assistant Project Manager and later Project Manager on a smaller project.",
+      "Supported 4–6 telecommunications and technology initiatives valued at over $1M.",
+      "Coordinated engineering, operations, vendor, and contractor teams of up to approximately 15–20 contributors.",
+      "Supported project planning, rollout activities, documentation, progress reporting, and execution follow-up.",
+      "Progressed from Project Coordinator to Assistant Project Manager and later independently led a smaller project.",
     ],
+    projects: [],
     tags: [
       "Telecommunications",
-      "Project Management",
-      "Vendors",
+      "IT Project Management",
+      "Project Coordination",
+      "Vendor Management",
       "Infrastructure",
+      "Project Reporting",
     ],
   },
   {
-    period: "Jul 2026 — Present",
-    company: "Animation Production",
-    role: "Volunteer Project Coordinator / Manager",
+    period: "Sep 2026 — Present",
+    company: "Television Animation Production",
+    role: "Part-Time Project Manager",
     location: "Remote / Creative Production",
     description:
-      "Currently coordinating an ongoing television animation production, bringing project-management discipline into a creative production environment.",
+      "Coordinate an ongoing animated television production, applying project management practices to a collaborative creative environment.",
     highlights: [
       "Coordinate production timelines, deliverables, reviews, dependencies, and team communication.",
-      "Work with a current team of approximately 7 contributors.",
-      "Support a planned 20-episode production, with approximately 5 minutes per episode.",
-      "Coordinate production toward an approximately 9–12 month target timeline.",
+      "Work with a multidisciplinary team of approximately 7 contributors.",
+      "Support a planned 20-episode animated television production.",
+      "Coordinate creative reviews, production priorities, and delivery milestones.",
+      "Support additional digital-content and campaign coordination across Canada and Iran.",
     ],
+    projects: [],
     tags: [
-      "Production",
-      "Animation",
-      "Creative",
-      "Coordination",
+      "Project Management",
+      "Animation Production",
+      "Creative Production",
+      "Team Coordination",
+      "Milestone Planning",
       "Delivery",
     ],
   },
@@ -95,8 +122,10 @@ export default function Experience() {
           </h2>
 
           <p className="mt-6 text-lg leading-8 text-zinc-600">
-            A career built around technical delivery, cross-functional
-            leadership, and increasingly creative production.
+            A career spanning telecommunications, software delivery,
+            enterprise systems, digital platforms, and creative
+            production, with a focus on cross-team coordination
+            and managing complex initiatives.
           </p>
         </motion.div>
 
@@ -171,6 +200,45 @@ export default function Experience() {
                       </div>
                     ))}
                   </div>
+
+                  {/* Selected Projects */}
+                  {experience.projects.length > 0 && (
+                    <div className="mt-10 space-y-5">
+                      {experience.projects.map((project) => (
+                        <div
+                          key={project.title}
+                          className="rounded-2xl border border-indigo-100 bg-indigo-50/40 p-6 md:p-8"
+                        >
+                          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+                            Selected Project
+                          </p>
+
+                          <h4 className="mt-3 text-xl font-bold tracking-tight text-zinc-900">
+                            {project.title}
+                          </h4>
+
+                          <p className="mt-4 leading-7 text-zinc-600">
+                            {project.description}
+                          </p>
+
+                          <div className="mt-5 grid gap-3">
+                            {project.highlights.map((highlight) => (
+                              <div
+                                key={highlight}
+                                className="flex gap-3"
+                              >
+                                <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500" />
+
+                                <p className="leading-7 text-zinc-600">
+                                  {highlight}
+                                </p>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
 
                   {/* Tags */}
                   <div className="mt-8 flex flex-wrap gap-2">

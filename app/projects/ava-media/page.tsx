@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -6,49 +7,151 @@ const platforms = [
   "Web",
   "Mobile",
   "Smart TV",
+  "Live Streaming",
+  "Video on Demand",
   "Scrum",
+  "Kanban",
   "QA / UAT",
   "API Integrations",
+  "Release Management",
 ];
 
 const responsibilities = [
   {
-    title: "Release Sequencing",
+    title: "Delivery Roadmap & Release Sequencing",
     description:
-      "Coordinated release sequencing across multiple platforms while aligning engineering, QA, and external dependencies.",
+      "Coordinated delivery milestones and release sequencing across Web, Mobile, and Smart TV, aligning engineering capacity, testing activities, and external dependencies.",
   },
   {
-    title: "QA & UAT",
+    title: "Cross-Team Coordination",
     description:
-      "Coordinated QA and UAT activities, helping the team identify blockers, clarify priorities, and prepare releases for production.",
+      "Maintained alignment across engineering, QA, Product, UI, Data, infrastructure, external partners, and business stakeholders throughout the delivery lifecycle.",
   },
   {
-    title: "Dependencies & Blockers",
+    title: "QA & Release Readiness",
     description:
-      "Tracked dependencies across internal teams, external partners, and approximately 6–8 API or integration touchpoints.",
+      "Coordinated integration testing, QA, UAT, defect prioritization, release readiness, and post-release stabilization across multiple platforms.",
   },
   {
-    title: "Stakeholder Alignment",
+    title: "Dependencies & Risk Management",
     description:
-      "Kept engineering, QA, partners, and stakeholders aligned around changing priorities, delivery decisions, and production needs.",
+      "Tracked approximately 6–8 API and integration dependencies, identified delivery risks, escalated blockers, and coordinated mitigation activities.",
+  },
+  {
+    title: "Capacity & Priority Management",
+    description:
+      "Coordinated competing priorities, shared technical resources, development capacity, and operational requirements across the product lifecycle.",
+  },
+  {
+    title: "Stakeholder Communication",
+    description:
+      "Communicated delivery progress, milestone forecasts, dependencies, risks, and priority changes to technical teams and business stakeholders.",
+  },
+];
+
+const decisions = [
+  {
+    title: "Managing an External API Delay",
+    challenge:
+      "An external vendor dependency delayed the availability of an API required for planned integration activities.",
+    action:
+      "Reviewed affected dependencies, identified work that could proceed independently, and resequenced development activities to reduce idle time while coordinating with the external partner.",
+    outcome:
+      "Maintained progress on unaffected work and resumed integration activities once the external dependency became available.",
+  },
+  {
+    title: "Improving Request Intake & Prioritization",
+    challenge:
+      "New business and operational requests were reaching developers directly, creating interruptions and competing priorities.",
+    action:
+      "Introduced a more structured intake process through Product, ensuring requests were reviewed, prioritized, and communicated through an agreed delivery workflow.",
+    outcome:
+      "Created clearer ownership, improved priority visibility, and reduced unplanned interruptions to development activities.",
+  },
+  {
+    title: "Adapting the Delivery Model",
+    challenge:
+      "As the platform transitioned into live production, operational issues and ongoing requests required a different delivery approach from planned development.",
+    action:
+      "Supported the transition from Scrum-based development cycles to a Kanban-style workflow for live operations, issue management, and continuous delivery.",
+    outcome:
+      "Established a delivery approach better suited to changing operational priorities and ongoing production needs.",
+  },
+];
+
+const releaseStages = [
+  {
+    number: "01",
+    title: "Web Platform",
+    description:
+      "Coordinated the initial web release, establishing the core streaming experience, product functionality, integrations, and testing processes.",
+  },
+  {
+    number: "02",
+    title: "Mobile Applications",
+    description:
+      "Coordinated the expansion to mobile platforms, aligning development priorities, shared dependencies, platform-specific requirements, and release readiness.",
+  },
+  {
+    number: "03",
+    title: "Smart TV",
+    description:
+      "Supported the extension of the streaming experience to television platforms, coordinating integration requirements, testing, and delivery dependencies.",
+  },
+  {
+    number: "04",
+    title: "Live Operations",
+    description:
+      "Coordinated ongoing releases, operational requests, defect prioritization, production stabilization, and continuous improvements.",
   },
 ];
 
 const ecosystem = [
-  "Web",
-  "Mobile",
+  "Web Platform",
+  "Mobile Applications",
   "Smart TV",
-  "6 Engineers",
-  "1–3 QA",
-  "~3 External Partners",
+  "Live Streaming",
+  "Video on Demand",
+  "User Accounts & Profiles",
+  "Content Search & Discovery",
+  "Favorites & Viewing History",
+  "Comments & Ratings",
+  "External Technology Partners",
   "6–8 API / Integration Dependencies",
   "50K+ Users",
 ];
 
 const lessons = [
-  "Multi-platform delivery requires active dependency management across technical boundaries, not just within an individual engineering team.",
-  "Release sequencing becomes increasingly important when multiple platforms and external dependencies need to move together.",
-  "The delivery model can evolve with the product, from structured development cycles to a more continuous production and stabilization workflow.",
+  {
+    title: "Manage Dependencies Across Teams",
+    description:
+      "Multi-platform delivery requires visibility into dependencies across the entire product ecosystem, rather than focusing only on individual team progress.",
+  },
+  {
+    title: "Protect Delivery Through Resequencing",
+    description:
+      "When an external dependency is delayed, identifying independent work and adjusting the delivery sequence can help maintain momentum.",
+  },
+  {
+    title: "Adapt Processes to the Product Lifecycle",
+    description:
+      "A delivery framework that works during planned development may need to evolve once a product enters live production.",
+  },
+  {
+    title: "Create Clear Intake & Ownership",
+    description:
+      "Structured request intake and transparent prioritization help protect engineering capacity while keeping business needs visible.",
+  },
+  {
+    title: "Release Readiness Is Cross-Functional",
+    description:
+      "Successful releases depend on alignment across engineering, QA, Product, infrastructure, business stakeholders, and external partners.",
+  },
+  {
+    title: "Optimize the Whole Delivery System",
+    description:
+      "Effective project management requires balancing milestones, dependencies, capacity, quality, and business priorities across the entire delivery environment.",
+  },
 ];
 
 export default function AvaMediaPage() {
@@ -70,7 +173,7 @@ export default function AvaMediaPage() {
           <div className="mx-auto max-w-6xl">
             <div className="max-w-4xl">
               <span className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-600">
-                Software & Technical Project Delivery
+                Multi-Platform Software & Technical Delivery
               </span>
 
               <h1 className="mt-6 text-5xl font-black tracking-tight text-zinc-950 md:text-7xl">
@@ -78,14 +181,15 @@ export default function AvaMediaPage() {
               </h1>
 
               <p className="mt-7 max-w-3xl text-xl leading-8 text-zinc-600 md:text-2xl">
-                Multi-platform software delivery across Web, Mobile,
-                and Smart TV.
+                Full-lifecycle delivery of a digital streaming
+                platform across Web, Mobile, and Smart TV.
               </p>
 
               <p className="mt-6 max-w-3xl text-lg leading-8 text-zinc-500">
-                Coordinated delivery across engineering, QA, external
-                partners, and stakeholders for a digital product serving
-                more than 50,000 users.
+                Coordinated cross-functional teams, release
+                sequencing, technical dependencies, external
+                partners, and live production for a digital
+                product serving more than 50,000 users.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-2">
@@ -106,45 +210,37 @@ export default function AvaMediaPage() {
         <section className="border-t border-zinc-100 px-6 py-20 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="grid gap-6 md:grid-cols-4">
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  50K+
+              {[
+                {
+                  value: "50K+",
+                  label: "Users",
+                },
+                {
+                  value: "3",
+                  label: "Major Platforms",
+                },
+                {
+                  value: "~15",
+                  label: "Contributors",
+                },
+                {
+                  value: "6–8",
+                  label: "API / Integration Dependencies",
+                },
+              ].map((stat) => (
+                <div
+                  key={stat.label}
+                  className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm"
+                >
+                  <div className="text-4xl font-bold tracking-tight text-zinc-900">
+                    {stat.value}
+                  </div>
+
+                  <p className="mt-3 text-sm font-medium text-zinc-500">
+                    {stat.label}
+                  </p>
                 </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Users
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  6
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Engineers
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  ~15
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Contributors
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  6–8
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  API / Integration Dependencies
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </section>
@@ -159,26 +255,36 @@ export default function AvaMediaPage() {
                 </span>
 
                 <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                  Coordinating delivery across platforms, teams, and
-                  technical dependencies.
+                  Delivering a connected product across
+                  multiple platforms and technical teams.
                 </h2>
               </div>
 
               <div>
                 <p className="text-lg leading-8 text-zinc-600">
-                  Ava Media was a multi-platform digital product
-                  spanning Web, Mobile, and Smart TV. Delivery involved
-                  approximately 15 contributors, including 6 engineers,
-                  1–3 QA resources, and approximately 3 external
-                  partners.
+                  Ava Media was a digital streaming product
+                  offering live television and video-on-demand
+                  content across Web, Mobile, and Smart TV.
+                  The product included user accounts, profiles,
+                  content discovery, favorites, viewing history,
+                  comments, and ratings.
                 </p>
 
                 <p className="mt-6 text-lg leading-8 text-zinc-600">
-                  The delivery environment also included approximately
-                  6–8 API and integration dependencies. Keeping releases,
-                  testing, priorities, dependencies, and stakeholder
-                  expectations aligned was a central part of the project
-                  coordination.
+                  Delivery involved approximately 15
+                  contributors across engineering, QA,
+                  Product, UI, Data, infrastructure, and
+                  external technology partners.
+                </p>
+
+                <p className="mt-6 text-lg leading-8 text-zinc-600">
+                  The environment included approximately
+                  6–8 API and integration dependencies.
+                  Shared technical resources, external
+                  deliverables, platform-specific requirements,
+                  and changing business priorities required
+                  continuous coordination throughout the
+                  delivery lifecycle.
                 </p>
               </div>
             </div>
@@ -194,15 +300,16 @@ export default function AvaMediaPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Coordinating technical delivery from development through
-                live production.
+                Technical Project Management across the
+                product delivery lifecycle.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-600">
-                My focus was keeping the different parts of the delivery
-                process connected: engineering work, QA, releases,
-                dependencies, external partners, and stakeholder
-                priorities.
+                As Technical Project Manager at Carbon,
+                my responsibility was to maintain alignment
+                across delivery milestones, technical
+                dependencies, team capacity, stakeholder
+                priorities, testing, and production releases.
               </p>
             </div>
 
@@ -225,6 +332,118 @@ export default function AvaMediaPage() {
           </div>
         </section>
 
+        {/* Key Decisions */}
+        <section className="bg-zinc-50 px-6 py-20 md:py-28">
+          <div className="mx-auto max-w-6xl">
+            <div className="max-w-3xl">
+              <span className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-600">
+                Key Decisions
+              </span>
+
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
+                Managing dependencies, priorities,
+                and changing delivery needs.
+              </h2>
+
+              <p className="mt-6 text-lg leading-8 text-zinc-600">
+                Selected examples of how I addressed
+                delivery challenges and adapted the
+                project workflow throughout the
+                product lifecycle.
+              </p>
+            </div>
+
+            <div className="mt-12 space-y-6">
+              {decisions.map((decision) => (
+                <div
+                  key={decision.title}
+                  className="rounded-3xl border border-zinc-200 bg-white p-8 md:p-10"
+                >
+                  <h3 className="text-2xl font-bold tracking-tight text-zinc-900">
+                    {decision.title}
+                  </h3>
+
+                  <div className="mt-8 grid gap-8 md:grid-cols-3">
+                    <div>
+                      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+                        Challenge
+                      </span>
+
+                      <p className="mt-3 leading-7 text-zinc-600">
+                        {decision.challenge}
+                      </p>
+                    </div>
+
+                    <div>
+                      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+                        Action
+                      </span>
+
+                      <p className="mt-3 leading-7 text-zinc-600">
+                        {decision.action}
+                      </p>
+                    </div>
+
+                    <div>
+                      <span className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+                        Outcome
+                      </span>
+
+                      <p className="mt-3 leading-7 text-zinc-600">
+                        {decision.outcome}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Release Roadmap */}
+        <section className="px-6 py-20 md:py-28">
+          <div className="mx-auto max-w-6xl">
+            <div className="max-w-3xl">
+              <span className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-600">
+                Release Roadmap
+              </span>
+
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
+                From initial release to a multi-platform
+                streaming ecosystem.
+              </h2>
+
+              <p className="mt-6 text-lg leading-8 text-zinc-600">
+                Delivery progressed through successive
+                platform releases, with ongoing coordination
+                of shared functionality, dependencies,
+                testing, and operational readiness.
+              </p>
+            </div>
+
+            <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+              {releaseStages.map((stage) => (
+                <div
+                  key={stage.number}
+                  className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm"
+                >
+                  <span className="text-4xl font-bold tracking-tight text-indigo-200">
+                    {stage.number}
+                  </span>
+
+                  <h3 className="mt-5 text-xl font-bold text-zinc-900">
+                    {stage.title}
+                  </h3>
+
+                  <p className="mt-4 leading-7 text-zinc-600">
+                    {stage.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Delivery Model */}
         <section className="bg-zinc-950 px-6 py-24 text-white md:py-32">
           <div className="mx-auto max-w-6xl">
@@ -234,14 +453,18 @@ export default function AvaMediaPage() {
               </span>
 
               <h2 className="mt-4 text-4xl font-bold tracking-tight md:text-5xl">
-                The delivery approach evolved with the product lifecycle.
+                The delivery approach evolved with
+                the product lifecycle.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-300">
-                During active development, the team worked in a
-                Scrum-style model. Once the product moved into live
-                production, the workflow shifted toward a Kanban-style
-                approach focused on ongoing delivery and stabilization.
+                During active development, the team
+                worked through structured Scrum-based
+                delivery cycles. Once the product moved
+                into live production, the workflow
+                shifted toward a Kanban-style approach
+                focused on continuous delivery,
+                operational priorities, and stabilization.
               </p>
             </div>
 
@@ -252,13 +475,15 @@ export default function AvaMediaPage() {
                 </span>
 
                 <h3 className="mt-4 text-2xl font-semibold">
-                  Scrum-style Delivery
+                  Scrum-based Delivery
                 </h3>
 
                 <p className="mt-4 leading-7 text-zinc-300">
-                  Coordinated development work, priorities, engineering,
-                  QA, and stakeholder alignment through structured
-                  delivery cycles.
+                  Coordinated sprint planning, backlog
+                  priorities, engineering capacity,
+                  integration dependencies, QA,
+                  milestones, and release readiness
+                  through structured development cycles.
                 </p>
               </div>
 
@@ -272,9 +497,10 @@ export default function AvaMediaPage() {
                 </h3>
 
                 <p className="mt-4 leading-7 text-zinc-300">
-                  Supported continuous prioritization, live issues,
-                  dependencies, production needs, and post-release
-                  stabilization.
+                  Supported continuous prioritization,
+                  structured request intake, production
+                  issues, defect management, ongoing
+                  releases, and post-release stabilization.
                 </p>
               </div>
             </div>
@@ -291,8 +517,8 @@ export default function AvaMediaPage() {
                 </span>
 
                 <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                  A multi-platform product with multiple technical
-                  touchpoints.
+                  A connected streaming experience
+                  across multiple technical touchpoints.
                 </h2>
               </div>
 
@@ -317,52 +543,94 @@ export default function AvaMediaPage() {
           <div className="mx-auto max-w-6xl">
             <div className="max-w-3xl">
               <span className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-600">
-                Outcome
+                Results & Business Impact
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Supported delivery of a live multi-platform product
-                serving 50K+ users.
+                Delivered a live multi-platform
+                streaming product serving 50K+ users.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-600">
-                The project progressed from active development into
-                live production, with the delivery approach adapting to
-                the needs of ongoing releases, operational issues,
-                dependencies, and post-release stabilization.
+                The project progressed from active
+                development through successive platform
+                releases and into live production.
+                The delivery approach adapted to changing
+                priorities, external dependencies,
+                operational needs, and continuous
+                product improvements.
               </p>
             </div>
 
             <div className="mt-12 grid gap-6 md:grid-cols-3">
-              <div className="rounded-3xl border border-indigo-100 bg-white p-8">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  50K+
+              {[
+                {
+                  value: "50K+",
+                  label:
+                    "Users supported across the product ecosystem",
+                },
+                {
+                  value: "3",
+                  label:
+                    "Major platforms: Web, Mobile, and Smart TV",
+                },
+                {
+                  value: "~15",
+                  label:
+                    "Contributors across the delivery environment",
+                },
+              ].map((result) => (
+                <div
+                  key={result.label}
+                  className="rounded-3xl border border-indigo-100 bg-white p-8"
+                >
+                  <div className="text-4xl font-bold tracking-tight text-zinc-900">
+                    {result.value}
+                  </div>
+
+                  <p className="mt-3 text-sm text-zinc-500">
+                    {result.label}
+                  </p>
                 </div>
+              ))}
+            </div>
 
-                <p className="mt-3 text-sm text-zinc-500">
-                  Users supported across the product ecosystem
-                </p>
-              </div>
+            <div className="mt-8 grid gap-6 md:grid-cols-2">
+              {[
+                {
+                  title: "Delivery Continuity",
+                  description:
+                    "Maintained progress on unaffected development activities during an external integration delay.",
+                },
+                {
+                  title: "Structured Prioritization",
+                  description:
+                    "Improved request visibility and ownership through a more structured Product-led intake process.",
+                },
+                {
+                  title: "Multi-Platform Coordination",
+                  description:
+                    "Aligned release activities, testing, and shared dependencies across three major platforms.",
+                },
+                {
+                  title: "Operational Transition",
+                  description:
+                    "Adapted the delivery workflow from planned development to ongoing live production and stabilization.",
+                },
+              ].map((result) => (
+                <div
+                  key={result.title}
+                  className="rounded-3xl border border-indigo-100 bg-white p-8"
+                >
+                  <h3 className="text-xl font-bold text-zinc-900">
+                    {result.title}
+                  </h3>
 
-              <div className="rounded-3xl border border-indigo-100 bg-white p-8">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  3
+                  <p className="mt-4 leading-7 text-zinc-600">
+                    {result.description}
+                  </p>
                 </div>
-
-                <p className="mt-3 text-sm text-zinc-500">
-                  Major platforms: Web, Mobile, and Smart TV
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-indigo-100 bg-white p-8">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  ~15
-                </div>
-
-                <p className="mt-3 text-sm text-zinc-500">
-                  Contributors across the delivery environment
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </section>
@@ -372,23 +640,27 @@ export default function AvaMediaPage() {
           <div className="mx-auto max-w-6xl">
             <div className="max-w-3xl">
               <span className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-600">
-                What I Learned
+                Lessons Learned
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Delivery management is about keeping the whole system
-                moving.
+                Delivery management is about keeping
+                the whole system moving.
               </h2>
             </div>
 
-            <div className="mt-12 grid gap-6 md:grid-cols-3">
+            <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {lessons.map((lesson) => (
                 <div
-                  key={lesson}
+                  key={lesson.title}
                   className="rounded-3xl border border-zinc-200 bg-zinc-50 p-8"
                 >
-                  <p className="leading-7 text-zinc-600">
-                    {lesson}
+                  <h3 className="text-lg font-bold text-zinc-900">
+                    {lesson.title}
+                  </h3>
+
+                  <p className="mt-4 leading-7 text-zinc-600">
+                    {lesson.description}
                   </p>
                 </div>
               ))}

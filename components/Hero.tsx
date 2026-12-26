@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -39,12 +40,12 @@ const item: Variants = {
 
 const stats = [
   {
-    value: "5+",
-    label: "Years in Technology Delivery",
+    value: "8+",
+    label: "Years in Project Management",
   },
   {
-    value: "4–6",
-    label: "Concurrent Initiatives",
+    value: "6+",
+    label: "Years in Software Delivery",
   },
   {
     value: "PMP",
@@ -128,26 +129,26 @@ export default function Hero() {
             variants={item}
             className="mt-5 text-lg font-medium text-zinc-600 sm:text-xl md:text-2xl"
           >
-            Technical Project Manager / Development Manager
+            Technical Project Manager
           </motion.h2>
 
           <motion.div
             variants={item}
             className="mt-3 text-sm font-medium text-indigo-600 sm:text-base"
           >
-            Software • Digital • Creative Production
+            Cross-Team Coordination • Software Delivery • Digital Platforms
           </motion.div>
 
           <motion.p
             variants={item}
             className="mt-6 max-w-2xl text-base leading-7 text-zinc-600 sm:text-lg sm:leading-8"
           >
-            PMP-certified Technical Project Manager with 5+ years of
-            experience delivering software, digital products, CRM and
-            systems initiatives across engineering, QA, Product,
-            business, and external partners. My background also
-            includes creative and animation production, bringing
-            together technical delivery and creative collaboration.
+            PMP-certified Technical Project Manager with 8+ years of
+            project management experience, including 6+ years of
+            full-lifecycle software delivery. Experienced in leading
+            concurrent initiatives, coordinating cross-functional teams,
+            managing dependencies, and delivering enterprise CRM systems,
+            multi-platform streaming products, and complex integrations.
           </motion.p>
 
           {/* CTA Buttons */}

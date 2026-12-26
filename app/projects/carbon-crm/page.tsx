@@ -1,3 +1,4 @@
+
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CaseStudyHero from "@/components/case-study/CaseStudyHero";
@@ -18,15 +19,16 @@ export default function CarbonCRMPage() {
 
       <main className="min-h-screen bg-zinc-50 text-zinc-900 pt-24">
         <CaseStudyHero
-          eyebrow="Software & Technical Project Delivery"
+          eyebrow="Enterprise Software & Cross-Team Delivery"
           title="Carbon CRM Transformation"
-          description="Technical project management across CRM, software, and digital-platform initiatives, coordinating engineering, QA, Product, business stakeholders, and external vendors."
+          description="Full-lifecycle delivery of an enterprise CRM enhancement initiative involving Microsoft Dynamics 365, custom development, system integrations, cross-functional teams, and external vendors."
           tags={[
             "Technical Project Manager",
+            "Enterprise CRM",
             "Microsoft Dynamics 365",
-            "Power Apps",
-            "Dataverse",
-            "Jira",
+            "Dependency Management",
+            "Release Management",
+            "Cross-Team Coordination",
             "Agile",
           ]}
         />
@@ -35,23 +37,23 @@ export default function CarbonCRMPage() {
         <section className="mx-auto max-w-6xl px-6">
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <StatCard
-              title="Role"
-              value="Technical Project Manager"
+              title="Project Duration"
+              value="~8 Months"
             />
 
             <StatCard
-              title="Concurrent Initiatives"
-              value="4–6"
+              title="Core Delivery Team"
+              value="9 Contributors"
             />
 
             <StatCard
-              title="Core Team"
-              value="6–9"
+              title="External Vendors"
+              value="4"
             />
 
             <StatCard
-              title="Project Budgets"
-              value="$100K–$300K"
+              title="CRM Handoff Improvement"
+              value="20–25%"
             />
           </div>
         </section>
@@ -59,20 +61,52 @@ export default function CarbonCRMPage() {
         {/* Overview */}
         <Section title="Overview">
           <p>
-            At Carbon, I managed software, CRM, and digital-platform
-            initiatives across cross-functional technical and business
-            teams. My role focused on turning business requirements into
-            structured delivery plans and keeping engineering, QA,
-            Product, stakeholders, and external vendors aligned throughout
-            the project lifecycle.
+            This initiative focused on enhancing an existing
+            enterprise CRM environment built on Microsoft Dynamics
+            365. The project involved improvements to customer
+            and contact management, marketing campaign workflows,
+            customer service processes, system integrations, and
+            business reporting capabilities.
           </p>
 
           <p className="mt-6">
-            Across the role, I managed approximately 4–6 concurrent
-            technical initiatives, with core delivery teams typically
-            ranging from 6–9 contributors. Projects commonly ran over
-            approximately 5–7 months, with budgets in the $100K–$300K
-            range.
+            As Technical Project Manager, I coordinated the
+            delivery lifecycle from requirements and planning
+            through development, integration, testing, user
+            acceptance, production release, and post-release
+            stabilization.
+          </p>
+
+          <p className="mt-6">
+            The CRM initiative was part of a broader delivery
+            environment in which I managed approximately 4–6
+            concurrent software and technical initiatives,
+            balancing shared resources, competing priorities,
+            technical dependencies, and stakeholder expectations.
+          </p>
+        </Section>
+
+        {/* Business Challenge */}
+        <Section title="Business Challenge">
+          <p>
+            The project required coordination across engineering,
+            QA, Product, business stakeholders, and four external
+            vendors. Several development and testing activities
+            depended on the readiness of external integrations
+            and vendor deliverables.
+          </p>
+
+          <p className="mt-6">
+            Approximately three to four weeks before the planned
+            release, the client requested that the production
+            launch be moved forward by two weeks.
+          </p>
+
+          <p className="mt-6">
+            The challenge was to accommodate the accelerated
+            business deadline without compromising essential
+            functionality, integration readiness, testing quality,
+            or production stability.
           </p>
         </Section>
 
@@ -81,52 +115,72 @@ export default function CarbonCRMPage() {
           <RoleCards
             items={[
               {
-                title: "Technical Project Management",
+                title: "Full-Lifecycle Project Management",
                 description:
-                  "Managed multiple concurrent software and CRM initiatives from planning through delivery, coordinating scope, schedule, dependencies, risks, and stakeholder expectations.",
+                  "Managed project scope, milestones, schedules, risks, dependencies, stakeholder expectations, and release readiness throughout the software delivery lifecycle.",
               },
               {
-                title: "Cross-functional Delivery",
+                title: "Cross-Team Coordination",
                 description:
-                  "Coordinated teams commonly including 3–5 developers, 1–2 QA resources, Product, business stakeholders, and external vendors.",
+                  "Coordinated a nine-person core team consisting of three developers, two QA specialists, Product, UI, Data, and Technical Project Management, alongside external vendors and business stakeholders.",
               },
               {
-                title: "Agile Delivery",
+                title: "Roadmap & Dependency Management",
                 description:
-                  "Supported Agile delivery through sprint planning, backlog coordination, Jira tracking, progress reporting, blocker removal, and release readiness.",
+                  "Maintained visibility into delivery milestones, integration dependencies, shared resource constraints, and activities affecting the critical path.",
               },
               {
-                title: "Stakeholder Management",
+                title: "Release & Quality Coordination",
                 description:
-                  "Maintained alignment between technical and business stakeholders by clarifying requirements, ownership, priorities, dependencies, and delivery expectations.",
+                  "Coordinated integration readiness, QA, business UAT, release criteria, Go/No-Go documentation, and post-release follow-up.",
+              },
+              {
+                title: "Risk & Issue Management",
+                description:
+                  "Identified emerging delivery risks, maintained project-health visibility, escalated blockers, and coordinated mitigation activities with responsible teams.",
+              },
+              {
+                title: "Stakeholder Communication",
+                description:
+                  "Communicated project progress, delivery forecasts, risks, scope decisions, and trade-offs to technical and business stakeholders.",
               },
             ]}
           />
         </Section>
 
         {/* Key Decisions */}
-        <Section title="Key Decisions">
+        <Section title="Key Decisions & Delivery Trade-Offs">
           <DecisionCards
             items={[
               {
-                title: "Structured Requirements & Ownership",
+                title: "Reassessed the Critical Path",
                 description:
-                  "Clarified requirements, responsibilities, and handoff points between teams to reduce ambiguity and improve the flow of work.",
+                  "Following the accelerated release request, reviewed remaining work, integration dependencies, QA requirements, and team capacity to identify activities essential to the revised launch date.",
               },
               {
-                title: "Managed Multiple Priorities",
+                title: "Prioritized Essential Release Scope",
                 description:
-                  "Balanced 4–6 concurrent technical initiatives by continuously evaluating priorities, dependencies, capacity, risks, and business needs.",
+                  "Worked with Product and business stakeholders to distinguish essential launch functionality from lower-priority enhancements that could be delivered after the initial release.",
               },
               {
-                title: "Coordinated Technical Dependencies",
+                title: "Resequenced Delivery Activities",
                 description:
-                  "Worked across engineering, QA, Product, business teams, and external vendors to identify dependencies early and keep delivery moving.",
+                  "Adjusted the delivery sequence and coordinated parallel activities where dependencies allowed, reducing unnecessary waiting between teams.",
               },
               {
-                title: "Improved CRM Handoffs",
+                title: "Protected Quality & Release Readiness",
                 description:
-                  "Clarified requirements, ownership, and handoff responsibilities, contributing to an approximately 20–25% improvement in CRM handoff turnaround.",
+                  "Maintained integration validation, QA, business UAT, and Go/No-Go criteria despite the compressed schedule.",
+              },
+              {
+                title: "Managed Stakeholder Expectations",
+                description:
+                  "Communicated the impact of the revised deadline, updated project-health reporting, and aligned stakeholders on scope trade-offs and post-release commitments.",
+              },
+              {
+                title: "Improved Requirements & Handoffs",
+                description:
+                  "Clarified requirements, ownership, acceptance expectations, and handoff responsibilities, contributing to an approximately 20–25% improvement in CRM handoff turnaround.",
               },
             ]}
           />
@@ -139,122 +193,145 @@ export default function CarbonCRMPage() {
               "Microsoft Dynamics 365",
               "Power Apps",
               "Dataverse",
+              "Custom Development",
+              "System Integrations",
               "Jira",
               "Confluence",
+              "Azure DevOps",
               "Microsoft Project",
               "Excel",
               "Agile",
               "Scrum",
               "QA / UAT",
-              "Custom Development",
-              "Integrations",
+              "Release Management",
               "External Vendors",
             ]}
           />
         </Section>
 
-        {/* Business Challenge */}
-        <Section title="Business Challenge">
-          <p>
-            The delivery environment involved multiple concurrent
-            initiatives, changing priorities, technical dependencies,
-            cross-functional teams, and external vendors. Keeping work
-            moving required more than tracking tasks; it required
-            maintaining a shared understanding of requirements, ownership,
-            risks, and priorities across technical and business teams.
-          </p>
-
-          <p className="mt-6">
-            I also supported internal systems used by approximately
-            20–100 users and coordinated UAT activities with groups
-            commonly ranging from around 10–20 participants.
-          </p>
-        </Section>
-
         {/* Project Timeline */}
-        <Section title="Project Delivery">
+        <Section title="Project Delivery Lifecycle">
           <Timeline
             items={[
               {
-                title: "Discovery & Requirements",
+                title: "March 2025 — Discovery & Requirements",
                 description:
-                  "Worked with business and technical stakeholders to understand objectives, clarify requirements, identify dependencies, and establish delivery priorities.",
+                  "Aligned business objectives, clarified requirements, reviewed the existing CRM environment, identified technical dependencies, and established initial delivery priorities.",
               },
               {
-                title: "Planning & Coordination",
+                title: "Planning & Delivery Roadmap",
                 description:
-                  "Built delivery plans, coordinated engineering and QA capacity, tracked dependencies, and maintained visibility across approximately 6 Jira boards.",
+                  "Established milestones, coordinated engineering and QA capacity, identified vendor dependencies, and structured the delivery backlog.",
               },
               {
-                title: "Development & QA",
+                title: "Development & Integration",
                 description:
-                  "Supported engineering and QA through implementation, sprint execution, blocker resolution, testing, UAT coordination, and stakeholder communication.",
+                  "Coordinated sprint execution, technical dependencies, external vendor activities, integration readiness, and ongoing stakeholder communication.",
               },
               {
-                title: "Release & Continuous Improvement",
+                title: "Release Schedule Change",
                 description:
-                  "Coordinated release readiness and production delivery while using feedback and lessons learned to improve future workflows and handoffs.",
+                  "Responded to a client request to accelerate the launch by two weeks through critical-path reassessment, scope prioritization, and delivery resequencing.",
+              },
+              {
+                title: "October 2025 — Production Release",
+                description:
+                  "Coordinated integration validation, QA, business UAT, Go/No-Go readiness, and production release of essential functionality.",
+              },
+              {
+                title: "Post-Release Stabilization",
+                description:
+                  "Coordinated production follow-up, minor issue resolution, and delivery of deferred enhancements over the following one to two sprints.",
               },
             ]}
           />
         </Section>
 
         {/* Results */}
-        <Section title="Results">
+        <Section title="Results & Business Impact">
           <ResultsGrid
             items={[
               {
-                title: "4–6 Concurrent Initiatives",
+                title: "Accelerated Release",
                 description:
-                  "Managed multiple technical product, software, CRM, and digital-platform initiatives simultaneously.",
+                  "Delivered essential CRM functionality in line with the revised launch date, two weeks ahead of the original schedule.",
               },
               {
                 title: "20–25% Faster CRM Handoffs",
                 description:
-                  "Improved CRM handoff turnaround by clarifying requirements, ownership, and responsibilities between teams.",
+                  "Improved handoff turnaround through clearer requirements, ownership, and coordination between business and technical teams.",
               },
               {
-                title: "6–9 Core Contributors",
+                title: "Controlled Scope Trade-Offs",
                 description:
-                  "Coordinated delivery across engineering, QA, Product, business stakeholders, and external vendors.",
+                  "Protected essential launch functionality while scheduling lower-priority enhancements for subsequent sprints.",
+              },
+              {
+                title: "Coordinated Vendor Dependencies",
+                description:
+                  "Maintained alignment across four external vendors and internal delivery teams throughout integration, testing, and release activities.",
+              },
+              {
+                title: "Release Quality Maintained",
+                description:
+                  "Preserved essential QA, UAT, integration validation, and Go/No-Go readiness despite the accelerated schedule.",
+              },
+              {
+                title: "Post-Release Continuity",
+                description:
+                  "Coordinated stabilization and completion of deferred enhancements following the initial production launch.",
               },
             ]}
           />
         </Section>
 
         {/* Delivery Scale */}
-        <Section title="Delivery Scale">
-          <div className="grid gap-6 md:grid-cols-3">
+        <Section title="Broader Delivery Responsibilities at Carbon">
+          <p>
+            Alongside this CRM initiative, I managed multiple
+            concurrent software and digital-platform projects,
+            coordinating shared resources, delivery priorities,
+            dependencies, risks, and stakeholder communication
+            across the broader project portfolio.
+          </p>
+
+          <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <StatCard
-              title="Projects"
+              title="Concurrent Initiatives"
               value="4–6"
             />
 
             <StatCard
-              title="Typical Cycle"
-              value="5–7 Months"
+              title="Typical Core Teams"
+              value="6–10"
             />
 
             <StatCard
-              title="Projects Delivered"
-              value="4–6 / ~18 Months"
+              title="Project Budgets"
+              value="$100K–$300K"
+            />
+
+            <StatCard
+              title="Typical Delivery Cycle"
+              value="5–9 Months"
             />
           </div>
         </Section>
 
         {/* AI in Delivery */}
-        <Section title="AI-Assisted Delivery">
+        <Section title="AI-Assisted Project Management">
           <p>
-            I also incorporated AI tools such as ChatGPT and Claude into
-            parts of the project-management workflow, including
-            documentation, reporting, meeting summaries, and communication
-            support.
+            I incorporated AI tools such as ChatGPT and Claude
+            into selected project-management activities,
+            including documentation, reporting, meeting
+            summaries, and communication support.
           </p>
 
           <p className="mt-6">
-            AI was used as a productivity and drafting tool, while project
-            decisions, validation, context, and final ownership remained
-            with me and the delivery team.
+            These tools supported productivity and information
+            organization, while validation, professional judgment,
+            stakeholder decisions, and final accountability
+            remained with me and the delivery team.
           </p>
         </Section>
 
@@ -263,19 +340,29 @@ export default function CarbonCRMPage() {
           <Lessons
             items={[
               {
-                title: "Clarity Creates Momentum",
+                title: "Dependencies Matter More Than Task Completion",
                 description:
-                  "When requirements, ownership, and priorities are clear, technical teams can spend more time delivering and less time resolving ambiguity.",
+                  "Individual teams can appear to be progressing well while unresolved integration or vendor dependencies threaten the overall release. Delivery visibility must extend beyond individual tasks.",
               },
               {
-                title: "Technical Delivery Is Cross-functional",
+                title: "Scope Flexibility Protects Delivery",
                 description:
-                  "Successful software delivery depends on keeping engineering, QA, Product, business stakeholders, and external partners connected throughout the lifecycle.",
+                  "When deadlines change, transparent prioritization and informed scope trade-offs can protect business objectives without sacrificing essential quality standards.",
               },
               {
-                title: "Good Project Management Creates Space for Teams",
+                title: "Early Risk Visibility Enables Better Decisions",
                 description:
-                  "The project manager's role is not to control every technical decision, but to create the clarity, structure, and communication that allow specialists to do their best work.",
+                  "Communicating emerging risks and changes in project health early gives stakeholders more time to evaluate options and agree on mitigation strategies.",
+              },
+              {
+                title: "Release Readiness Is a Shared Responsibility",
+                description:
+                  "Successful production delivery requires alignment across engineering, QA, Product, business stakeholders, and external partners rather than isolated team-level completion.",
+              },
+              {
+                title: "Project Management Enables Technical Teams",
+                description:
+                  "The project manager's role is to create the structure, visibility, alignment, and decision-making environment that allows technical specialists to perform effectively.",
               },
             ]}
           />
@@ -285,8 +372,8 @@ export default function CarbonCRMPage() {
         <section className="mx-auto max-w-6xl px-6 py-24">
           <NextProject
             href="/projects/ava-media"
-            title="Ava Media"
-            description="Explore a multi-platform software delivery project spanning Web, Mobile, Smart TV, engineering, QA, and external partners."
+            title="Ava Media — Streaming Platform"
+            description="Explore the delivery of a multi-platform streaming product across Web, Mobile, and Smart TV, serving more than 50,000 users."
           />
         </section>
       </main>

@@ -1,24 +1,32 @@
+
 export default function About() {
   const skills = [
     "Technical Project Management",
-    "Software Delivery",
-    "Digital Products",
-    "CRM & Systems",
-    "Agile",
-    "Scrum",
-    "Kanban",
-    "Jira",
-    "Stakeholder Management",
-    "Cross-functional Leadership",
-    "Risk & Dependency Management",
-    "Release Management",
+    "Cross-Team Coordination",
+    "Full-Lifecycle Software Delivery",
+    "Cross-Project Planning",
+    "Dependency Management",
+    "Risk & Issue Management",
+    "Milestone & Capacity Planning",
+    "Release Sequencing & Readiness",
+    "Enterprise CRM & Systems",
+    "Digital Platforms & Integrations",
+    "QA & UAT Coordination",
+    "Stakeholder & Vendor Management",
+    "Cross-Functional Leadership",
+    "Leadership Reporting",
+    "Scope & Change Control",
+    "Agile / Scrum / Kanban",
+    "Hybrid / Waterfall",
+    "Jira / Confluence / Azure DevOps",
+    "Process Improvement",
   ];
 
   const stats = [
-    { value: "5+", label: "Years in Technology Delivery" },
+    { value: "8+", label: "Years in Project Management" },
+    { value: "6+", label: "Years in Software Delivery" },
     { value: "4–6", label: "Concurrent Initiatives" },
-    { value: "PMP", label: "Certified" },
-    { value: "Vancouver", label: "Based in Canada" },
+    { value: "50K+", label: "Streaming Platform Users" },
   ];
 
   const journey = [
@@ -26,25 +34,25 @@ export default function About() {
       number: "01",
       title: "Engineering Foundation",
       description:
-        "My engineering education gave me a structured way to approach complex problems, evaluate constraints, and make decisions with incomplete information.",
+        "My Master's degree in Structural Engineering gave me a structured approach to complex problems, evaluating constraints, managing risks, and making informed decisions. I also pursued MBA studies at the University of Tehran.",
     },
     {
       number: "02",
-      title: "Technical Project Management",
+      title: "Telecommunications & IT Project Management",
       description:
-        "I moved into technology delivery, coordinating engineering, QA, Product, business teams, vendors, and stakeholders across complex initiatives.",
+        "At Korek Telecom, I progressed from project coordination into project management, supporting telecommunications and technology initiatives across engineering, operations, contractors, and external vendors.",
     },
     {
       number: "03",
-      title: "Software & Digital Delivery",
+      title: "Technical Project Management & Software Delivery",
       description:
-        "My experience grew across software, CRM, digital platforms, systems, integrations, and cross-functional product delivery.",
+        "At Carbon, I led concurrent technology initiatives across enterprise CRM systems, software development, multi-platform streaming products, and complex integrations, coordinating cross-functional teams throughout the software development lifecycle.",
     },
     {
       number: "04",
       title: "Creative Production",
       description:
-        "More recently, I've also brought project-management discipline into creative environments, including animation, media, and music production.",
+        "Alongside my technology career, I have worked in music, media, and animation production, applying project management principles to creative environments where collaboration, iteration, and delivery are equally important.",
     },
   ];
 
@@ -63,42 +71,60 @@ export default function About() {
           <h2 className="mt-6 text-4xl font-bold tracking-tight text-zinc-900 md:text-5xl">
             Technical thinking.
             <br />
-            Product delivery.
+            Cross-team collaboration.
             <br />
-            Creative perspective.
+            Software delivery.
           </h2>
 
           <div className="mt-10 space-y-7 text-lg leading-8 text-zinc-600">
             <p>
-              I'm a Technical Project Manager / Development Manager
-              with 5+ years of experience delivering software, digital
-              products, CRM initiatives, and technology projects across
-              cross-functional teams.
+              I'm a PMP-certified Technical Project Manager with
+              8+ years of project management experience, including
+              6+ years of full-lifecycle software delivery across
+              enterprise systems, digital platforms, CRM, and
+              software integrations.
             </p>
 
             <p>
-              My work sits between the technical, operational, and human
-              sides of a project: creating clarity, managing
-              dependencies and risks, aligning stakeholders, and helping
-              teams turn complex requirements into work that can
-              actually be delivered.
+              I've managed 4–6 concurrent initiatives, working
+              with cross-functional teams of 6–10 contributors
+              and managing initiative budgets ranging from
+              $100K to $300K. My experience includes coordinating
+              the delivery of a multi-platform streaming product
+              serving over 50,000 users and improving key CRM
+              workflow turnaround times by approximately 20–25%.
             </p>
 
             <p>
-              My engineering background gives me a structured way of
-              thinking, while years of working with software teams have
-              taught me that successful delivery depends just as much
-              on communication, judgment, and collaboration as it does
-              on process.
+              I particularly enjoy working at the intersection
+              of business and technology, bringing clarity to
+              complex initiatives, managing cross-project
+              dependencies, aligning stakeholders, coordinating
+              releases, and helping teams deliver under changing
+              priorities and constraints.
             </p>
 
             <p>
-              Outside of technology, I'm also a musician and creative
-              producer. My experience in music, media, and animation
-              has given me another perspective on collaboration,
-              iteration, and creative production — and it is becoming
-              increasingly relevant to the kind of technology and
-              creative projects I want to work on.
+              My engineering background has shaped the way I
+              approach complex problems, while my experience
+              working with software teams has taught me that
+              successful delivery depends as much on communication,
+              judgment, and collaboration as it does on process
+              and technical knowledge.
+            </p>
+
+            <p>
+              I hold a Master's degree in Structural Engineering
+              and a Project Management Professional (PMP)
+              certification. I have also pursued MBA studies
+              at the University of Tehran.
+            </p>
+
+            <p>
+              Beyond technology, my background in music, media,
+              and creative production brings a different
+              perspective to teamwork, problem-solving,
+              and collaboration.
             </p>
           </div>
         </div>
@@ -147,7 +173,8 @@ export default function About() {
             </p>
 
             <h3 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900">
-              From engineering foundations to software and creative
+              From engineering foundations to technology
+              leadership, software delivery, and creative
               production.
             </h3>
           </div>

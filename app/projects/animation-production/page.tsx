@@ -1,5 +1,95 @@
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+
+const tags = [
+  "Animation",
+  "Production Management",
+  "Project Management",
+  "Creative Production",
+];
+
+const stats = [
+  {
+    value: "7",
+    label: "Current Team Members",
+  },
+  {
+    value: "20",
+    label: "Planned Episodes",
+  },
+  {
+    value: "~5 min",
+    label: "Per Episode",
+  },
+  {
+    value: "9–12 mo.",
+    label: "Target Production Duration",
+  },
+];
+
+const responsibilities = [
+  {
+    title: "Production Timeline",
+    description:
+      "Coordinate production timelines and help keep work progressing toward planned episode and delivery milestones.",
+  },
+  {
+    title: "Deliverables",
+    description:
+      "Track production deliverables and maintain visibility into what needs to be completed, reviewed, and moved forward.",
+  },
+  {
+    title: "Reviews & Dependencies",
+    description:
+      "Coordinate reviews and dependencies between different parts of the production process so that blockers are identified early.",
+  },
+  {
+    title: "Team Communication",
+    description:
+      "Support communication across the seven-person team and keep everyone aligned on current priorities and next steps.",
+  },
+];
+
+const productionScope = [
+  {
+    value: "4",
+    title: "Core Characters",
+    description:
+      "A central family forms the core of the production's character structure.",
+  },
+  {
+    value: "~10",
+    title: "Supporting Characters",
+    description:
+      "Additional characters are currently anticipated as part of the broader production.",
+  },
+  {
+    value: "20",
+    title: "Planned Episodes",
+    description:
+      "Approximately five minutes of animation planned for each episode.",
+  },
+];
+
+const workflow = [
+  "Planning",
+  "Production",
+  "Review",
+  "Revision",
+  "Delivery",
+];
+
+const skills = [
+  "Project Management",
+  "Production Planning",
+  "Timeline Management",
+  "Dependency Management",
+  "Creative Production",
+  "Team Communication",
+  "Review Coordination",
+  "Delivery Management",
+];
 
 export default function AnimationProductionPage() {
   return (
@@ -8,7 +98,7 @@ export default function AnimationProductionPage() {
 
       <main className="bg-white">
         {/* Hero */}
-        <section className="relative overflow-hidden px-6 pb-24 pt-20 md:pb-32 md:pt-28">
+        <section className="relative isolate overflow-hidden px-6 pb-24 pt-20 md:pb-32 md:pt-28">
           <div className="absolute inset-0 -z-10">
             <div className="absolute left-1/2 top-[-180px] h-[650px] w-[650px] -translate-x-1/2 rounded-full bg-violet-100/60 blur-3xl" />
 
@@ -30,23 +120,18 @@ export default function AnimationProductionPage() {
               </h1>
 
               <p className="mt-7 max-w-3xl text-xl leading-8 text-zinc-600 md:text-2xl">
-                Coordinating a television animation production from
-                planning through delivery.
+                Managing a television animation production
+                from planning through delivery.
               </p>
 
               <p className="mt-6 max-w-3xl text-lg leading-8 text-zinc-500">
-                A current production project where I coordinate
-                timelines, deliverables, reviews, dependencies, and
-                communication across a creative production team.
+                An ongoing production project where I coordinate
+                timelines, deliverables, reviews, dependencies,
+                and communication across a creative production team.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-2">
-                {[
-                  "Animation",
-                  "Production Management",
-                  "Project Coordination",
-                  "Creative Production",
-                ].map((tag) => (
+                {tags.map((tag) => (
                   <span
                     key={tag}
                     className="rounded-full border border-zinc-200 bg-zinc-50 px-4 py-2 text-sm font-medium text-zinc-600"
@@ -63,50 +148,25 @@ export default function AnimationProductionPage() {
         <section className="border-t border-zinc-100 px-6 py-20 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="grid gap-6 md:grid-cols-4">
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  7
+              {stats.map((stat) => (
+                <div
+                  key={stat.label}
+                  className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm"
+                >
+                  <div className="text-4xl font-bold tracking-tight text-zinc-900">
+                    {stat.value}
+                  </div>
+
+                  <p className="mt-3 text-sm font-medium text-zinc-500">
+                    {stat.label}
+                  </p>
                 </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Current Team Members
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  20
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Planned Episodes
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  ~5 min
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Per Episode
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-7 shadow-sm">
-                <div className="text-4xl font-bold tracking-tight text-zinc-900">
-                  9–12 mo.
-                </div>
-
-                <p className="mt-3 text-sm font-medium text-zinc-500">
-                  Target Production
-                </p>
-              </div>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* Context */}
+        {/* Production Context */}
         <section className="bg-zinc-50 px-6 py-20 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
@@ -116,23 +176,22 @@ export default function AnimationProductionPage() {
                 </span>
 
                 <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                  A real production environment where creative work
-                  meets project management.
+                  A creative production environment where
+                  storytelling meets project management.
                 </h2>
               </div>
 
               <div>
                 <p className="text-lg leading-8 text-zinc-600">
-                  This is an ongoing television animation production
-                  created for an Iranian television network serving
-                  audiences outside Iran.
+                  This is an ongoing television animation
+                  production developed for a television network.
                 </p>
 
                 <p className="mt-6 text-lg leading-8 text-zinc-600">
                   The production is planned as a 20-episode series,
-                  with each episode approximately five minutes long and
-                  a target production duration of approximately nine to
-                  twelve months.
+                  with each episode approximately five minutes
+                  long and a target production duration of
+                  approximately nine to twelve months.
                 </p>
               </div>
             </div>
@@ -148,64 +207,31 @@ export default function AnimationProductionPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Keeping the creative production moving.
+                Managing creative production and delivery.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-600">
-                As a volunteer Project Coordinator / Manager, I help
-                translate the creative production plan into an
-                organized delivery process.
+                As a part-time Project Manager, I help translate
+                the creative production plan into an organized
+                delivery process.
               </p>
             </div>
 
             <div className="mt-12 grid gap-6 md:grid-cols-2">
-              <div className="rounded-3xl border border-zinc-200 bg-white p-8">
-                <span className="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
-                  Production Timeline
-                </span>
+              {responsibilities.map((item) => (
+                <div
+                  key={item.title}
+                  className="rounded-3xl border border-zinc-200 bg-white p-8"
+                >
+                  <span className="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
+                    {item.title}
+                  </span>
 
-                <p className="mt-4 leading-7 text-zinc-600">
-                  Coordinate production timelines and help keep work
-                  progressing toward planned episode and delivery
-                  milestones.
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-8">
-                <span className="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
-                  Deliverables
-                </span>
-
-                <p className="mt-4 leading-7 text-zinc-600">
-                  Track production deliverables and help maintain
-                  visibility into what needs to be completed, reviewed,
-                  and moved forward.
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-8">
-                <span className="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
-                  Reviews & Dependencies
-                </span>
-
-                <p className="mt-4 leading-7 text-zinc-600">
-                  Coordinate reviews and dependencies between different
-                  parts of the production process so that blockers are
-                  identified early.
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-zinc-200 bg-white p-8">
-                <span className="text-sm font-semibold uppercase tracking-[0.2em] text-indigo-600">
-                  Team Communication
-                </span>
-
-                <p className="mt-4 leading-7 text-zinc-600">
-                  Support communication across the approximately
-                  seven-person team and help keep everyone aligned on
-                  current priorities and next steps.
-                </p>
-              </div>
+                  <p className="mt-4 leading-7 text-zinc-600">
+                    {item.description}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -219,61 +245,43 @@ export default function AnimationProductionPage() {
               </span>
 
               <h2 className="mt-4 text-4xl font-bold tracking-tight md:text-5xl">
-                A long-form production with a defined creative scope.
+                An episodic production with a defined
+                creative scope.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-300">
-                The current plan includes a family of four core
-                characters supported by approximately ten supporting
-                characters, with production organized across a
-                nine-to-twelve-month target timeline.
+                The current plan includes a family of four
+                core characters supported by approximately
+                ten supporting characters, with production
+                organized across a nine-to-twelve-month
+                target timeline.
               </p>
             </div>
 
             <div className="mt-14 grid gap-6 md:grid-cols-3">
-              <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
-                <div className="text-4xl font-bold">4</div>
+              {productionScope.map((item) => (
+                <div
+                  key={item.title}
+                  className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur"
+                >
+                  <div className="text-4xl font-bold">
+                    {item.value}
+                  </div>
 
-                <h3 className="mt-4 text-xl font-semibold">
-                  Core Characters
-                </h3>
+                  <h3 className="mt-4 text-xl font-semibold">
+                    {item.title}
+                  </h3>
 
-                <p className="mt-3 leading-7 text-zinc-300">
-                  A central family forms the core of the production's
-                  character structure.
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
-                <div className="text-4xl font-bold">~10</div>
-
-                <h3 className="mt-4 text-xl font-semibold">
-                  Supporting Characters
-                </h3>
-
-                <p className="mt-3 leading-7 text-zinc-300">
-                  Additional characters are currently anticipated as
-                  part of the broader production.
-                </p>
-              </div>
-
-              <div className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur">
-                <div className="text-4xl font-bold">20</div>
-
-                <h3 className="mt-4 text-xl font-semibold">
-                  Planned Episodes
-                </h3>
-
-                <p className="mt-3 leading-7 text-zinc-300">
-                  Approximately five minutes of animation planned for
-                  each episode.
-                </p>
-              </div>
+                  <p className="mt-3 leading-7 text-zinc-300">
+                    {item.description}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* Workflow */}
+        {/* Production Workflow */}
         <section className="px-6 py-20 md:py-28">
           <div className="mx-auto max-w-6xl">
             <div className="max-w-3xl">
@@ -282,25 +290,21 @@ export default function AnimationProductionPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Managing the flow between creative work and delivery.
+                Managing the flow between creative work
+                and delivery.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-600">
-                Animation production involves interconnected creative
-                tasks, reviews, dependencies, and deliverables. My
-                focus is keeping that flow visible and coordinated
-                while allowing the creative team to do its work.
+                Animation production involves interconnected
+                creative tasks, reviews, dependencies, and
+                deliverables. My focus is keeping that flow
+                visible and coordinated while allowing the
+                creative team to do its work.
               </p>
             </div>
 
             <div className="mt-14 flex flex-col gap-4 md:flex-row md:items-center">
-              {[
-                "Planning",
-                "Production",
-                "Review",
-                "Revision",
-                "Delivery",
-              ].map((stage, index) => (
+              {workflow.map((stage, index) => (
                 <div
                   key={stage}
                   className="flex flex-1 items-center gap-4"
@@ -315,7 +319,7 @@ export default function AnimationProductionPage() {
                     </p>
                   </div>
 
-                  {index < 4 && (
+                  {index < workflow.length - 1 && (
                     <span className="hidden text-xl text-zinc-300 md:block">
                       →
                     </span>
@@ -343,16 +347,17 @@ export default function AnimationProductionPage() {
                 </h2>
 
                 <p className="mt-6 text-lg leading-8 text-zinc-600">
-                  Because production is ongoing, the focus of this
-                  case study is on scope, coordination, workflow, and
-                  responsibilities rather than final performance
-                  metrics.
+                  Current activities focus on production
+                  planning, episode coordination, creative
+                  reviews, dependency management, and
+                  delivery milestones.
                 </p>
 
                 <p className="mt-5 text-lg leading-8 text-zinc-600">
-                  As the project progresses, this page can evolve to
-                  include confirmed milestones, production outcomes,
-                  and other measurable results.
+                  As production progresses, confirmed
+                  milestones and measurable outcomes will
+                  provide further insight into the project
+                  and its delivery.
                 </p>
               </div>
             </div>
@@ -368,30 +373,21 @@ export default function AnimationProductionPage() {
               </span>
 
               <h2 className="mt-4 text-3xl font-bold tracking-tight text-zinc-900 md:text-4xl">
-                Creative production still needs strong delivery
-                management.
+                Creative production requires strong
+                delivery management.
               </h2>
 
               <p className="mt-6 text-lg leading-8 text-zinc-600">
-                This project brings my technical project-management
-                experience into a creative production environment,
-                where schedules, dependencies, communication, reviews,
-                and delivery discipline are just as important as the
-                creative work itself.
+                This project brings my technical project
+                management experience into a creative production
+                environment, where schedules, dependencies,
+                communication, reviews, and delivery discipline
+                are essential to supporting the creative process.
               </p>
             </div>
 
             <div className="mt-12 flex flex-wrap gap-3">
-              {[
-                "Project Coordination",
-                "Production Planning",
-                "Timeline Management",
-                "Dependency Management",
-                "Creative Production",
-                "Team Communication",
-                "Review Coordination",
-                "Delivery Management",
-              ].map((skill) => (
+              {skills.map((skill) => (
                 <span
                   key={skill}
                   className="rounded-full border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-sm font-medium text-zinc-700"
@@ -406,7 +402,7 @@ export default function AnimationProductionPage() {
         {/* Back */}
         <section className="px-6 py-20 md:py-28">
           <div className="mx-auto max-w-6xl">
-            <a
+            <Link
               href="/projects"
               className="group inline-flex items-center gap-2 rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white transition-all hover:-translate-y-1 hover:bg-indigo-600 hover:shadow-xl"
             >
@@ -415,7 +411,7 @@ export default function AnimationProductionPage() {
               <span className="transition-transform duration-300 group-hover:translate-x-1">
                 →
               </span>
-            </a>
+            </Link>
           </div>
         </section>
       </main>
